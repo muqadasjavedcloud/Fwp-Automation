@@ -1,0 +1,39 @@
+{
+  "cookies": [
+    {
+      "name": "token",
+      "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwicm9sZSI6eyJfX2VudGl0eSI6IlJvbGVFbnRpdHkiLCJpZCI6MSwibmFtZSI6IkFkbWluIn0sInNlc3Npb25JZCI6MTUxMCwiaWF0IjoxNzgwNTY5ODYxLCJleHAiOjE3ODA2NTYyNjF9.yIHO7i9A0M6_vKtkracJZSvS3MXo70nYwgVQGEVmt1Y",
+      "domain": "fwp.daticsai.com",
+      "path": "/",
+      "expires": 1780656261,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "refreshToken",
+      "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSWQiOjE1MTAsImhhc2giOiI2OGE0YzMxOTM3YmQ5NDQ4MTA1MzgxYTBhOTNkNDQ2OTUyMTAyMjllNDk1MmIyMTMyODQwNmU1OGRlNjg5N2QwIiwiaWF0IjoxNzgwNTY5ODYxLCJleHAiOjE3ODA4MjkwNjF9.2SVbKS-RMN02Ta_CYsZZdfBw5JIqVbn7JNkLvnaFWQg",
+      "domain": "fwp.daticsai.com",
+      "path": "/",
+      "expires": 1781174660,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://fwp.daticsai.com",
+      "localStorage": [
+        {
+          "name": "dashboard_qa_session_scope",
+          "value": "qa-1-1780569860626"
+        },
+        {
+          "name": "dashboard-date-range",
+          "value": "{\"from\":\"2026-05-31T19:00:00.000Z\",\"to\":\"2026-06-30T18:59:59.999Z\"}"
+        }
+      ]
+    }
+  ]
+}
