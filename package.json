@@ -1,16 +1,20 @@
 {
   "name": "fwp-regression",
   "version": "1.0.0",
-  "description": "",
+  "description": "FWP (Flat World Partners) regression automation suite — Playwright + JS, happy path coverage",
   "main": "index.js",
   "scripts": {
-    "test": "npx playwright test",
-    "test:login": "npx playwright test tests/auth/login.spec.js",
-    "test:headed": "npx playwright test --headed",
-    "test:report": "npx playwright show-report"
+    "test"              : "npx playwright test",
+    "test:headed"       : "npx playwright test --headed",
+    "test:login"        : "npx playwright test tests/auth/login.spec.js --headed",
+    "test:funds"        : "npx playwright test tests/funds/ --headed",
+    "test:organizations": "npx playwright test tests/organizations/ --headed",
+    "test:people"       : "npx playwright test tests/people/ --headed",
+    "test:tasks"        : "npx playwright test tests/tasks/ --headed",
+    "test:report"       : "npx playwright show-report"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": ["playwright", "automation", "qa", "regression", "fwp"],
+  "author": "muqadasjavedcloud",
   "license": "ISC",
   "type": "commonjs",
   "devDependencies": {

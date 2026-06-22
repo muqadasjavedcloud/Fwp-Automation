@@ -1,5 +1,18 @@
+# Environment — never commit credentials
 .env
+
+# Dependencies
 node_modules/
+
+# Playwright output
 playwright-report/
 test-results/
+*.png
+*.webm
+*.zip
+
+# Auth state — generated at runtime by login test
+playwright/.auth/user.json
+
+# Debug/temp files
 auth.json
